@@ -7,8 +7,8 @@ const weatherMainBox = document.getElementById("weather-main-box");
 document.getElementById("go-to-signup").addEventListener("click", (e) => { e.preventDefault(); loginForm.classList.add("hidden"); signupForm.classList.remove("hidden"); });
 document.getElementById("go-to-login").addEventListener("click", (e) => { e.preventDefault(); signupForm.classList.add("hidden"); loginForm.classList.remove("hidden"); });
 
-// Hamare chalte hue server ka URL
-const backendURL = "http://localhost:3000/api";
+// --- Tumhara Live Cloud Server URL (Localhost se badal diya h) ---
+const backendURL = "https://weather-app-v9xn.onrender.com/api";
 
 // --- 1. SIGN UP (DATABASE ME ACCOUNT BANANA) ---
 document.getElementById("signup-btn").addEventListener("click", () => {
