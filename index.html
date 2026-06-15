@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Weather App with Backend</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="auth-box" id="auth-container">
+        <div id="login-form">
+            <h2>🔒 Login</h2>
+            <input type="text" id="login-username" placeholder="Enter Username">
+            <input type="password" id="login-password" placeholder="Enter Password">
+            <button id="login-btn">Login</button>
+            <p style="margin-top: 15px; font-size: 14px;">Naya account banana h? <a href="#" id="go-to-signup" style="color: #00ff88;">Sign Up</a></p>
+        </div>
+
+        <div id="signup-form" class="hidden">
+            <h2>📝 Sign Up</h2>
+            <input type="text" id="signup-username" placeholder="Create Username">
+            <input type="password" id="signup-password" placeholder="Create Password">
+            <button id="signup-btn">Create Account</button>
+            <p style="margin-top: 15px; font-size: 14px;">Pehle se account h? <a href="#" id="go-to-login" style="color: #00ff88;">Login</a></p>
+        </div>
+    </div>
+
+    <div class="weather-box hidden" id="weather-main-box">
+        <h2>🌦️ Weather App</h2>
+        <input type="text" id="city-input" placeholder="Enter City Name...">
+        <button id="search-btn">Search</button>
+
+        <div class="weather-details">
+            <h3 id="city-name">Delhi</h3>
+            <p id="temperature">28°C</p>
+            <p id="description">Clear Sky</p>
+        </div>
+        <button id="logout-btn" style="background-color: #666; margin-top: 20px; padding: 5px 15px; font-size: 12px;">Logout</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

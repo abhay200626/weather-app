@@ -1,0 +1,95 @@
+/* Poore page ki setting */
+body {
+    background: linear-gradient(135deg, #1e3c72, #2a5298); /* Blueish gradient background */
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* Weather card ka box */
+.weather-box {
+    background: rgba(255, 255, 255, 0.1); /* Glassmorphism look (thoda transparent) */
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    text-align: center;
+    width: 300px;
+}
+
+h2 {
+    margin-top: 0;
+    font-size: 24px;
+}
+
+/* Input box jahan text likhenge */
+input {
+    width: 80%;
+    padding: 10px;
+    border: none;
+    border-radius: 20px;
+    outline: none;
+    font-size: 16px;
+    text-align: center;
+}
+
+/* Search Button */
+button {
+    background-color: #ff6b6b;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    margin-top: 15px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #ff4747; /* Hover karne par dark hoga */
+}
+
+/* Weather Info wala section */
+.weather-details {
+    margin-top: 25px;
+}
+
+#temperature {
+    font-size: 40px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+#description {
+    font-style: italic;
+    text-transform: capitalize;
+    color: #e0e0e0;
+}
+/* Login Card ka style */
+.auth-box {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    text-align: center;
+    width: 300px;
+}
+
+/* Password field ke liye thoda margin */
+#password {
+    margin-top: 15px;
+}
+
+/* Kisi bhi cheez ko chupane ke liye class */
+.hidden {
+    display: none !important;
+}
